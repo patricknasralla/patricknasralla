@@ -14,56 +14,113 @@ import Logo from '../components/icons/Logo.astro';
   <div class="statement-section">
     <div class="text">
       <p class="statement">
-        A creative and driven full-stack engineer with a passion for data
-        representation. My goal is to create innovative and unique user
-        experiences as part of a cutting-edge team.
+        Senior graphics and systems engineer. Led the WebGPU rebuild of a
+        browser-based 3D data visualisation engine (2-4x frame-rate gains), and
+        as co-founder/CTO of Visibyl built a Rust runtime running speech and
+        language models offline on mobile and Raspberry Pi with ~50ms response
+        latency. I have a passion for low-level graphics, data visualisation and
+        science communication, grounded in earlier careers in clinical medicine
+        and graphic design.
       </p>
     </div>
   </div>
-  <Section title="Core Skills">
-    <div class="text">
-      <ul>
-        <li>
-          Programming languages including Javascript/Typescript; C#/C++;
-          WebGL/GLSL.
-        </li>
-        <li>
-          JS frameworks including React/Redux/Hooks, GraphQL, ThreeJS, Gatsby
-          and Jest.
-        </li>
-        <li>
-          Experience with Git, Git-flow and working with version control
-          systems.
-        </li>
-        <li>Web Design: HTML, CSS and CSS in JS frameworks.</li>
-        <li>
-          Excellent knowledge of graphic design, layout and colour theory.
-        </li>
-        <li>Strong communication and team skills.</li>
-      </ul>
-    </div>
-  </Section>
   <Section title="work history">
     <div class="work-entry">
-      <h3 class="work-title">Software Developer, KPV Lab.</h3>
+      <h3 class="work-title">Co-Founder &amp; CTO, Visibyl Ltd.</h3>
       <div class="circle-large"></div>
-      <h3 class="work-title work-date">2020 - Present</h3>
+      <h3 class="work-title work-date">2025 - Present</h3>
     </div>
     <div class="text">
       <p class="work-description">
-        Edinburgh based data visualisation company.
+        Edinburgh. Voice-interaction platform with responses guaranteed
+        on-script by design: small on-device models choose paths through a
+        pre-written conversation graph instead of generating free text.
       </p>
+      <h4 class="role-title">
+        Full-time Feb 2026 - Present, part-time from Jan 2025
+      </h4>
       <ul>
         <li>
-          Working in React and Three JS to build a next generation data
-          visualisation tool.
+          Designed and built the on-device runtime in Rust (ONNX Runtime,
+          WebSocket/HTTP). It streams speech recognition and runs speech and
+          language models fully offline on mobile and Raspberry Pi, with ~50ms
+          average from end of speech to audio out.
         </li>
         <li>
-          Have helped architect and refine many aspects of the custom code base.
+          Built a modular compute-shader particle engine with SDF morphing, MPM
+          fluid simulation and volumetric self-shadowing for client
+          visualisations.
         </li>
         <li>
-          Worked to speed up render pipline with custom GLSL shader code to
-          offload computation to the GPU.
+          Built a stackable inference architecture that loads only the models
+          the current conversation node needs, plus context-aware speech
+          recognition that weights decoder tokens towards likely replies.
+        </li>
+        <li>
+          Designed a fully data-driven conversation graph format, along with
+          browser-based authoring tooling (React/TypeScript over WebSocket),
+          agent-enabled editing of graph data and custom agentic LLM pipelines
+          that generated the conversation content for each deployment.
+        </li>
+        <li>
+          Shipped live voice-driven deployments used by the public, including an
+          offline mobile guide to the Met Museum collection (~2,000 curated
+          responses) and IP characters running unattended at a UK holiday park.
+        </li>
+        <li>
+          Runtime runs as a local service or as a Unity/Unreal plugin. Built
+          in-app Unity UI for client builds.
+        </li>
+        <li>
+          Owned architecture, technical strategy and pricing. Led commercial
+          scoping and delivery with clients.
+        </li>
+      </ul>
+    </div>
+    <div class="circle-small"></div>
+    <div class="entry-line"></div>
+    <div class="work-entry">
+      <h3 class="work-title">KPV Lab Ltd.</h3>
+      <div class="circle-large"></div>
+      <h3 class="work-title work-date">2020 - 2026</h3>
+    </div>
+    <div class="text">
+      <p class="work-description">
+        Edinburgh. Browser-based platform for building production-grade 3D
+        visualisations of arbitrary data.
+      </p>
+      <h4 class="role-title">Senior Software Engineer (Mar 2024 - Jan 2026)</h4>
+      <ul>
+        <li>
+          Led the WebGPU engine rebuild with a cross-disciplinary team of 5,
+          resulting in a 2-4x frame-rate improvement across typical scenes.
+        </li>
+        <li>
+          Designed the data-to-renderer pipeline: a scene-graph-driven,
+          instanced rendering pipeline with zoom-dependent level-of-detail
+          aggregation when data exceeds GPU texture limits, handling datasets of
+          hundreds of thousands of rows.
+        </li>
+        <li>
+          Data-driven gradient system for colouring materials from data values.
+        </li>
+      </ul>
+      <h4 class="role-title">Software Engineer (May 2020 - Mar 2024)</h4>
+      <ul>
+        <li>
+          Implemented a text rendering engine in WebGL using MSDF for crisp
+          characters.
+        </li>
+        <li>
+          Created a deferred screen-space rendering pipeline with GTAO by
+          extending core Three.js.
+        </li>
+        <li>
+          Ported surface geometry to the GPU to allow for real-time deformation.
+        </li>
+        <li>
+          Built and extended editor UI in React/TypeScript, designing new panels
+          and workflows as the product grew.
         </li>
       </ul>
     </div>
@@ -72,31 +129,19 @@ import Logo from '../components/icons/Logo.astro';
     <div class="work-entry">
       <h3 class="work-title">Founder, Tr33llion Ltd.</h3>
       <div class="circle-large"></div>
-      <h3 class="work-title work-date">2017 - 2020</h3>
+      <h3 class="work-title work-date">2016 - 2020</h3>
     </div>
     <div class="text">
       <p class="work-description">
-        Edinburgh based start-up building a tree-based technical document
-        framework.
+        Edinburgh. Start-up building a tree-based technical document framework.
+        Ran alongside clinical work.
       </p>
       <ul>
         <li>
-          Implemented an n-ary tree based framework for display and storage of
-          text based documents.
+          Built an n-ary tree framework and editor for structured, tagged
+          medical notes, with in-editor tree traversal driven purely by typing.
         </li>
-        <li>
-          Created a front-end application utilising the above framework to tag,
-          save and search medical notes.
-        </li>
-        <li>
-          Developed a bespoke system for tree traversal within a text editor
-          allowing a user to create deeply nested and tagged documents simply by
-          typing.
-        </li>
-        <li>
-          Managed the business side of a startup. Pitching to pre-seed investors
-          and day to day administration and organisation.
-        </li>
+        <li>Pitched to pre-seed investors.</li>
       </ul>
     </div>
     <div class="circle-small"></div>
@@ -108,70 +153,39 @@ import Logo from '../components/icons/Logo.astro';
     </div>
     <div class="text">
       <p class="work-description">
-        NHS doctor. Working mainly in Emergency Medicine as part of the A&amp;E
-        Department at the Royal Infirmary, Edinburgh.
+        Emergency Medicine at the Royal Infirmary of Edinburgh.
       </p>
       <ul>
         <li>
-          Developed valuable team working skills in a high pressure environment.
+          Ran resuscitation teams of 5 or more to provide emergency care in
+          critical situations.
         </li>
         <li>
-          Excellent interpersonal skills: explaining difficult concepts and
-          defusing situations.
+          Made rapid decisions under pressure and explained complex situations
+          clearly, including breaking bad news to patients and families.
         </li>
         <li>
-          Public speaking and presentation experience. Delivered multiple
-          conference presentations.
-        </li>
-        <li>
-          Managed diverse teams with varying skill-sets to provide patient care
-          on wards and in the Emergency Department.
+          Gave conference presentations as part of ongoing clinical development.
         </li>
       </ul>
     </div>
     <div class="circle-small"></div>
     <div class="entry-line"></div>
     <div class="work-entry">
-      <h3 class="work-title">Creative Director, Smileyoureyesoff Ltd.</h3>
+      <h3 class="work-title">Earlier career</h3>
       <div class="circle-large"></div>
-      <h3 class="work-title work-date">2008 - 2011</h3>
+      <h3 class="work-title work-date">2006 - 2011</h3>
     </div>
     <div class="text">
-      <p class="work-description">
-        London based design firm. Specialising in bespoke Adobe Flash Websites.
-      </p>
       <ul>
         <li>
-          Built interactive websites and games for various clients including:
-          the Royal National Institute of Blind People, the Wellcome Trust, the
-          Royal Festival Hall and Nestle Purina.
+          Creative Director, Smileyoureyesoff Ltd. (London, 2008 - 2011):
+          interactive Flash sites and games for the RNIB, the Wellcome Trust,
+          the Royal Festival Hall and Nestle Purina.
         </li>
         <li>
-          Worked closely with our lead developer to ensure that projects
-          deployed rapidly, to spec and to high standard.
-        </li>
-        <li>Created a unique branding and design system for the company.</li>
-      </ul>
-    </div>
-    <div class="circle-small"></div>
-    <div class="entry-line"></div>
-    <div class="work-entry">
-      <h3 class="work-title">
-        Lead graphic and web designer, Biomed Central Ltd.
-      </h3>
-      <div class="circle-large"></div>
-      <h3 class="work-title work-date">2006 - 2008</h3>
-    </div>
-    <div class="text">
-      <p class="work-description">London based open-access publishing firm.</p>
-      <ul>
-        <li>HTML, CSS, PHP and JS experience.</li>
-        <li>
-          Managed design projects and product launches for various journals and
-          exhibitions.
-        </li>
-        <li>
-          Created a new company style guide and design systems/documentation.
+          Lead Graphic &amp; Web Designer, BioMed Central (London, 2006 - 2008):
+          design systems and product launches.
         </li>
       </ul>
     </div>
@@ -193,40 +207,50 @@ import Logo from '../components/icons/Logo.astro';
       </p>
     </div>
   </Section>
-  <Section title="personal-projects">
+  <Section title="technologies">
     <div class="text">
-      <h3 id="coronavirus-3d-visualisation-www.covid19visualiser.com">
-        Coronavirus 3D visualisation:
-        <a href="https://covid19visualiser.com/">www.covid19visualiser.com</a>
-      </h3>
-      <ul>
-        <li>
-          A bespoke, interactive 3D visualisation of global COVID-19 cumulative
-          cases and reported deaths.
-        </li>
-        <li>Built in React, ThreeJS and GLSL.</li>
-        <li>
-          Uses a custom GLSL shader to dynamically move over 300,000 particles
-          to display cases/deaths over time using data from international
-          datasets.
-        </li>
-        <li>
-          Created a novel algorithm for transforming 32bit floating point data
-          to RGBA texture for use in the shader.
-        </li>
-        <li>
-          Developed a custom weighting algorithm to triangulate closest
-          geographical points based on Lat/Long data to each particle on the
-          sphere.
-        </li>
+      <ul class="tech-list">
+        {[
+          'Rust',
+          'TypeScript',
+          'C#',
+          'C++',
+          'WGSL/GLSL/HLSL',
+          'WebGPU',
+          'wgpu',
+          'WebGL',
+          'Three.js',
+          'Unity',
+          'ONNX Runtime',
+          'React',
+          'Agentic development via Claude Code',
+        ].map((tech) => (
+          <li>{tech}</li>
+        ))}
       </ul>
-      <h3 id="personal-blog-www.patricknasralla.com">
-        Personal Blog:
-        <a href="https://www.patricknasralla.com">www.patricknasralla.com</a>
-      </h3>
+    </div>
+  </Section>
+  <Section title="open source & public work">
+    <div class="text">
       <ul>
-        <li>Static site built in React using Gatsby and GraphQL.</li>
-        <li>Designed from scratch using custom css and typography.</li>
+        <li>
+          <a href="https://visibyl.ai">Visibyl</a>: a cutting-edge conversation
+          engine with zero hallucination.
+        </li>
+        <li>
+          <a href="https://github.com/patricknasralla/ariad">Ariad</a>: a set of
+          skills and extensions for AI code review.
+        </li>
+        <li>
+          <a href="https://github.com/patricknasralla/reviewy">Reviewy</a>: a
+          Rust-based TUI for rapid human-in-the-loop AI development.
+        </li>
+        <li>
+          <a href="https://www.youtube.com/@TheAbandonWindow">
+            The Abandon Window
+          </a>
+          : YouTube channel.
+        </li>
       </ul>
     </div>
   </Section>
@@ -379,6 +403,39 @@ import Logo from '../components/icons/Logo.astro';
     @media (min-width: 768px) {
       text-align: left;
       width: 30rem;
+    }
+  }
+
+  .role-title {
+    color: var(--highlight);
+    margin: 2rem 0 1rem 0;
+  }
+
+  /* Every item carries a dot on both sides. Items overlap by one dot width
+     (negative margin) so adjacent dots coincide and read as a single
+     separator, while each wrapped line still starts and ends with a dot. The
+     list's left padding cancels the overlap so lines stay centred. */
+  .tech-list {
+    --dot-width: 1.4em;
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 var(--dot-width);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    li {
+      display: flex;
+      margin: 0 0 0.6rem calc(-1 * var(--dot-width));
+      padding: 0;
+      hyphens: none;
+    }
+    li::before,
+    li::after {
+      content: '\00B7';
+      flex: 0 0 var(--dot-width);
+      text-align: center;
+      color: var(--highlight);
     }
   }
 
