@@ -1,0 +1,144 @@
+---
+import Logo from './icons/Logo.astro';
+import Hamburger from './icons/Hamburger.astro';
+
+const links = [
+  { href: '/articles/', label: 'Articles' },
+  { href: '/contact/', label: 'Contact' },
+  { href: '/cv/', label: 'CV' },
+];
+---
+
+<nav class="bar">
+  <div class="items">
+    <a class="logo" href="/" aria-label="Home">
+      <Logo />
+    </a>
+    <div class="desktop-links">
+      {links.map((l) => (
+        <a class="nav-link" href={l.href}>
+          {l.label}
+        </a>
+      ))}
+    </div>
+    <button
+      class="menu-button"
+      popovertarget="mobile-menu"
+      aria-label="Open menu"
+    >
+      <Hamburger />
+    </button>
+  </div>
+</nav>
+
+<!-- Native popover: opens from the button, closes on outside click / Esc. No JS. -->
+<div id="mobile-menu" class="floating-menu" popover>
+  {links.map((l) => (
+    <a class="nav-link menu-link" href={l.href}>
+      {l.label}
+    </a>
+  ))}
+</div>
+
+<style>
+  .bar {
+    width: 100%;
+    height: 50px;
+    position: fixed;
+    z-index: 100;
+    background-color: var(--background-translucent);
+    top: 0;
+    left: 0;
+  }
+
+  .items {
+    width: 95%;
+    height: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 2%;
+    padding-right: 2%;
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+    fill: var(--highlight);
+    stroke: var(--highlight);
+    &:hover {
+      fill: var(--bright-blue);
+      stroke: var(--bright-blue);
+    }
+  }
+
+  .desktop-links {
+    display: none;
+    @media (min-width: 768px) {
+      display: flex;
+    }
+  }
+
+  .nav-link {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 1rem;
+    font-family: var(--font-sans);
+    letter-spacing: -0.03rem;
+    font-weight: 300;
+    font-size: 1.6rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    &:link,
+    &:visited,
+    &:active {
+      color: var(--highlight);
+    }
+    &:hover {
+      color: var(--bright-blue);
+    }
+    @media (min-width: 980px) {
+      font-size: 1.8rem;
+    }
+  }
+
+  .menu-button {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    @media (min-width: 768px) {
+      display: none;
+    }
+  }
+
+  .floating-menu {
+    /* reset UA popover styles */
+    inset: 50px 0 auto 0;
+    margin: 0;
+    border: none;
+    padding: 0;
+    width: 100%;
+    background-color: var(--background-translucent);
+    text-align: center;
+    &:popover-open {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    &::backdrop {
+      background: transparent;
+    }
+  }
+
+  .menu-link {
+    padding: 3rem 0;
+  }
+</style>

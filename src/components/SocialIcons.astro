@@ -1,0 +1,40 @@
+---
+import Twitter from './icons/Twitter.astro';
+import LinkedIn from './icons/LinkedIn.astro';
+import GitHub from './icons/GitHub.astro';
+import { site } from '../site';
+---
+
+<div class="icons">
+  <a class="icon-link" href={site.social.twitter} aria-label="Twitter">
+    <Twitter />
+  </a>
+  <a class="icon-link" href={site.social.linkedin} aria-label="LinkedIn">
+    <LinkedIn />
+  </a>
+  <a class="icon-link" href={site.social.github} aria-label="GitHub">
+    <GitHub />
+  </a>
+</div>
+
+<style>
+  .icons {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 0.8rem 0 0 0;
+    width: 30rem;
+    @media (min-width: 375px) {
+      width: 35rem;
+    }
+    @media (min-width: 768px) {
+      margin: 1rem 0 0 0;
+      width: 72rem;
+    }
+  }
+
+  .icon-link {
+    width: 24px;
+    height: 24px;
+  }
+</style>

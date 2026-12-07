@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/Section.astro';
+import Twitter from '../components/icons/Twitter.astro';
+import Facebook from '../components/icons/Facebook.astro';
+import LinkedIn from '../components/icons/LinkedIn.astro';
+import GitHub from '../components/icons/GitHub.astro';
+import Email from '../components/icons/Email.astro';
+import { site } from '../site';
+---
+
+<BaseLayout title="Contact Me" description="Contact Page.">
+  <Section title="Contact">
+    <div class="contacts">
+      <div class="single">
+        <h1>Twitter:</h1>
+        <a class="icon-link" href={site.social.twitter}>
+          <Twitter />
+        </a>
+      </div>
+      <div class="single">
+        <h1>Facebook:</h1>
+        <a class="icon-link" href={site.social.facebook}>
+          <Facebook />
+        </a>
+      </div>
+      <div class="single">
+        <h1>LinkedIn:</h1>
+        <a class="icon-link" href={site.social.linkedin}>
+          <LinkedIn />
+        </a>
+      </div>
+      <div class="single">
+        <h1>GitHub:</h1>
+        <a class="icon-link" href={site.social.github}>
+          <GitHub />
+        </a>
+      </div>
+      <div class="single">
+        <h1>Email:</h1>
+        <a class="mail-link" href={`mailto:${site.author.email}`}>
+          <Email />
+        </a>
+      </div>
+    </div>
+  </Section>
+</BaseLayout>
+
+<style>
+  .contacts {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .icon-link {
+    margin-left: 3rem;
+    width: 100px;
+    height: 100px;
+  }
+
+  .mail-link {
+    margin-left: 3rem;
+    width: 100px;
+    stroke: var(--highlight);
+    &:hover {
+      stroke: var(--bright-blue);
+    }
+  }
+
+  .single {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5rem;
+  }
+</style>

@@ -1,0 +1,222 @@
+:root {
+  --background: #101921;
+  --background-highlight: #262d33;
+  --non-focus: #585f65;
+  --main: #81878b;
+  --main-bright: #9da1a4;
+  --highlight: #dadddf;
+  --bright-red: #ff0014;
+  --bright-orange: #ff6e00;
+  --bright-yellow: #f3a900;
+  --bright-green: #009b00;
+  --bright-cyan: #009c94;
+  --bright-blue: #008eff;
+  --bright-purple: #bf2bff;
+  --bright-magenta: #f5006c;
+  /* translucent background used by the nav bar and article title overlays */
+  --background-translucent: #101921aa;
+
+  --font-sans: 'Montserrat', sans-serif;
+  --font-serif: 'Libre Baskerville', serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  scroll-behavior: smooth;
+  font-size: 62.5%;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  color: var(--highlight);
+  background-color: var(--background);
+  margin: 0;
+  padding: 0;
+  text-rendering: optimizeLegibility;
+}
+
+/* Global font and typography styles for consistency */
+h1,
+h2,
+h3 {
+  font-family: var(--font-sans);
+  letter-spacing: -0.01rem;
+  color: var(--highlight);
+  line-height: 1.2;
+  margin: 0;
+  font-kerning: normal;
+  font-feature-settings: 'kern';
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 2.4rem;
+  margin: 0 0 1.2rem 0;
+  @media (min-width: 768px) {
+    font-size: 2.5rem;
+    margin: 0 0 1.4rem 0;
+  }
+  @media (min-width: 980px) {
+    margin: 0 0 1.6rem 0;
+    font-size: 2.6rem;
+  }
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin: 0 0 0.6rem 0;
+  @media (min-width: 768px) {
+    font-size: 2.1rem;
+    margin: 0 0 0.7rem 0;
+  }
+  @media (min-width: 980px) {
+    margin: 0 0 0.8rem 0;
+    font-size: 2.2rem;
+  }
+}
+
+h3 {
+  font-weight: 500;
+  font-size: 1.7rem;
+  margin: 0 0 0.6rem 0;
+  @media (min-width: 768px) {
+    font-size: 1.8rem;
+    margin: 0 0 0.7rem 0;
+  }
+  @media (min-width: 980px) {
+    margin: 0 0 0.8rem 0;
+    font-size: 1.9rem;
+  }
+}
+
+h4 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--highlight);
+}
+
+p,
+li {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 1.4;
+  color: var(--main-bright);
+  margin: 0 0 0.6rem 0;
+  hyphens: none;
+  font-kerning: normal;
+  font-feature-settings: 'kern';
+  @media (min-width: 768px) {
+    font-size: 1.7rem;
+    margin: 0 0 0.7rem 0;
+    hyphens: auto;
+  }
+  @media (min-width: 980px) {
+    margin: 0 0 0.8rem 0;
+    font-size: 1.8rem;
+  }
+}
+
+ul,
+ol {
+  margin: 3rem 0 3rem 0.8rem;
+  padding: 0 0 0 2rem;
+}
+
+li {
+  padding-left: 0.8rem;
+}
+
+li > ul,
+li > ol {
+  margin: 0;
+}
+
+strong {
+  font-weight: 700;
+  color: var(--highlight);
+}
+
+em {
+  font-style: italic;
+}
+
+a {
+  /* break long urls so they don't break the layout */
+  overflow-wrap: break-word;
+  word-break: break-word;
+  color: var(--main-bright);
+  &:visited {
+    color: var(--main-bright);
+  }
+  &:hover,
+  &:active {
+    color: var(--highlight);
+  }
+}
+
+small {
+  margin: 0;
+  font-size: 0.9rem;
+  @media (min-width: 768px) {
+    font-size: 1rem;
+  }
+  @media (min-width: 980px) {
+    font-size: 1.1rem;
+  }
+}
+
+pre,
+code {
+  font-family: var(--font-mono);
+  font-size: 1.6rem;
+  line-height: 1.4;
+  @media (min-width: 768px) {
+    font-size: 1.7rem;
+  }
+  @media (min-width: 980px) {
+    font-size: 1.8rem;
+  }
+}
+
+blockquote {
+  border-left: var(--main-bright) solid 0.5rem;
+  display: block;
+  margin: 1.6rem 0;
+  padding: 1rem 2rem 0.1rem 2rem;
+  padding-inline: 0.8rem;
+  font-style: italic;
+}
+
+/* paragraph spacing */
+:is(p, li, ol, ul, pre, div) + :is(h1, h2, h3) {
+  margin-top: 4rem;
+}
+
+img {
+  background-color: transparent;
+}
+
+p > img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Shared icon styling (was StyledSVG) */
+.icon {
+  fill-rule: evenodd;
+  clip-rule: evenodd;
+  stroke-linejoin: round;
+  stroke-miterlimit: 2;
+  fill: var(--highlight);
+  &:hover {
+    fill: var(--bright-blue);
+  }
+}
