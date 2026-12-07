@@ -1,0 +1,33 @@
+---
+import { getCollection } from 'astro:content';
+import ArticleStub from './ArticleStub.astro';
+
+interface Props {
+  limit?: number;
+}
+const { limit } = Astro.props;
+
+// Newest first.
+const articles = (await getCollection('articles'))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
+  .slice(0, limit);
+---
+
+{articles.map((article) => (
+  <a class="article-link" href={`/pages/${article.id}/`}>
+    <ArticleStub
+      type={article.data.type}
+      title={article.data.title}
+      excerpt={article.data.excerpt}
+    />
+  </a>
+))}
+
+<style>
+  .article-link {
+    text-decoration: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+</style>

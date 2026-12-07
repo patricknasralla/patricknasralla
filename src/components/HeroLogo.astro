@@ -1,0 +1,86 @@
+---
+import { Image } from 'astro:assets';
+import Logo from './icons/Logo.astro';
+import background from '../assets/img/background.jpg';
+---
+
+<div class="hero">
+  <div class="main">
+    <div class="logo-box">
+      <Logo />
+    </div>
+    <h1 class="name">Patrick Nasralla</h1>
+    <h2 class="tagline">Software Developer | Medical Doctor</h2>
+  </div>
+  <Image
+    class="hero-image"
+    src={background}
+    alt=""
+    widths={[640, 1024, 1600, 2400]}
+    sizes="100vw"
+    loading="eager"
+    fetchpriority="high"
+    quality={90}
+  />
+</div>
+
+<style>
+  .hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .main {
+    position: absolute;
+    z-index: 10;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .logo-box {
+    width: 65px;
+    height: 65px;
+    fill: var(--highlight);
+    stroke: var(--highlight);
+    @media (min-width: 980px) {
+      width: 75px;
+      height: 75px;
+    }
+  }
+
+  .name {
+    font-weight: 300;
+    letter-spacing: -0.05rem;
+    text-transform: uppercase;
+    font-size: 2.2rem;
+    margin: 3rem 0 1.5rem 0;
+    text-align: center;
+    @media (min-width: 980px) {
+      font-size: 2.4rem;
+      margin: 4rem 0 2rem 0;
+    }
+  }
+
+  .tagline {
+    font-weight: 300;
+    letter-spacing: -0.05rem;
+    font-size: 1.6rem;
+    margin: 0;
+    text-align: center;
+    @media (min-width: 980px) {
+      font-size: 1.8rem;
+    }
+  }
+</style>

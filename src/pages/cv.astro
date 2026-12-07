@@ -1,0 +1,388 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/Section.astro';
+import Logo from '../components/icons/Logo.astro';
+---
+
+<BaseLayout title="My CV" description="CV of Dr. Patrick Nasralla">
+  <div class="title-section">
+    <div class="logo-box">
+      <Logo />
+    </div>
+    <h1 class="name">Patrick Nasralla</h1>
+  </div>
+  <div class="statement-section">
+    <div class="text">
+      <p class="statement">
+        A creative and driven full-stack engineer with a passion for data
+        representation. My goal is to create innovative and unique user
+        experiences as part of a cutting-edge team.
+      </p>
+    </div>
+  </div>
+  <Section title="Core Skills">
+    <div class="text">
+      <ul>
+        <li>
+          Programming languages including Javascript/Typescript; C#/C++;
+          WebGL/GLSL.
+        </li>
+        <li>
+          JS frameworks including React/Redux/Hooks, GraphQL, ThreeJS, Gatsby
+          and Jest.
+        </li>
+        <li>
+          Experience with Git, Git-flow and working with version control
+          systems.
+        </li>
+        <li>Web Design: HTML, CSS and CSS in JS frameworks.</li>
+        <li>
+          Excellent knowledge of graphic design, layout and colour theory.
+        </li>
+        <li>Strong communication and team skills.</li>
+      </ul>
+    </div>
+  </Section>
+  <Section title="work history">
+    <div class="work-entry">
+      <h3 class="work-title">Software Developer, KPV Lab.</h3>
+      <div class="circle-large"></div>
+      <h3 class="work-title work-date">2020 - Present</h3>
+    </div>
+    <div class="text">
+      <p class="work-description">
+        Edinburgh based data visualisation company.
+      </p>
+      <ul>
+        <li>
+          Working in React and Three JS to build a next generation data
+          visualisation tool.
+        </li>
+        <li>
+          Have helped architect and refine many aspects of the custom code base.
+        </li>
+        <li>
+          Worked to speed up render pipline with custom GLSL shader code to
+          offload computation to the GPU.
+        </li>
+      </ul>
+    </div>
+    <div class="circle-small"></div>
+    <div class="entry-line"></div>
+    <div class="work-entry">
+      <h3 class="work-title">Founder, Tr33llion Ltd.</h3>
+      <div class="circle-large"></div>
+      <h3 class="work-title work-date">2017 - 2020</h3>
+    </div>
+    <div class="text">
+      <p class="work-description">
+        Edinburgh based start-up building a tree-based technical document
+        framework.
+      </p>
+      <ul>
+        <li>
+          Implemented an n-ary tree based framework for display and storage of
+          text based documents.
+        </li>
+        <li>
+          Created a front-end application utilising the above framework to tag,
+          save and search medical notes.
+        </li>
+        <li>
+          Developed a bespoke system for tree traversal within a text editor
+          allowing a user to create deeply nested and tagged documents simply by
+          typing.
+        </li>
+        <li>
+          Managed the business side of a startup. Pitching to pre-seed investors
+          and day to day administration and organisation.
+        </li>
+      </ul>
+    </div>
+    <div class="circle-small"></div>
+    <div class="entry-line"></div>
+    <div class="work-entry">
+      <h3 class="work-title">Medical Doctor, NHS Lothian.</h3>
+      <div class="circle-large"></div>
+      <h3 class="work-title work-date">2015 - 2019</h3>
+    </div>
+    <div class="text">
+      <p class="work-description">
+        NHS doctor. Working mainly in Emergency Medicine as part of the A&amp;E
+        Department at the Royal Infirmary, Edinburgh.
+      </p>
+      <ul>
+        <li>
+          Developed valuable team working skills in a high pressure environment.
+        </li>
+        <li>
+          Excellent interpersonal skills: explaining difficult concepts and
+          defusing situations.
+        </li>
+        <li>
+          Public speaking and presentation experience. Delivered multiple
+          conference presentations.
+        </li>
+        <li>
+          Managed diverse teams with varying skill-sets to provide patient care
+          on wards and in the Emergency Department.
+        </li>
+      </ul>
+    </div>
+    <div class="circle-small"></div>
+    <div class="entry-line"></div>
+    <div class="work-entry">
+      <h3 class="work-title">Creative Director, Smileyoureyesoff Ltd.</h3>
+      <div class="circle-large"></div>
+      <h3 class="work-title work-date">2008 - 2011</h3>
+    </div>
+    <div class="text">
+      <p class="work-description">
+        London based design firm. Specialising in bespoke Adobe Flash Websites.
+      </p>
+      <ul>
+        <li>
+          Built interactive websites and games for various clients including:
+          the Royal National Institute of Blind People, the Wellcome Trust, the
+          Royal Festival Hall and Nestle Purina.
+        </li>
+        <li>
+          Worked closely with our lead developer to ensure that projects
+          deployed rapidly, to spec and to high standard.
+        </li>
+        <li>Created a unique branding and design system for the company.</li>
+      </ul>
+    </div>
+    <div class="circle-small"></div>
+    <div class="entry-line"></div>
+    <div class="work-entry">
+      <h3 class="work-title">
+        Lead graphic and web designer, Biomed Central Ltd.
+      </h3>
+      <div class="circle-large"></div>
+      <h3 class="work-title work-date">2006 - 2008</h3>
+    </div>
+    <div class="text">
+      <p class="work-description">London based open-access publishing firm.</p>
+      <ul>
+        <li>HTML, CSS, PHP and JS experience.</li>
+        <li>
+          Managed design projects and product launches for various journals and
+          exhibitions.
+        </li>
+        <li>
+          Created a new company style guide and design systems/documentation.
+        </li>
+      </ul>
+    </div>
+  </Section>
+  <Section title="education">
+    <div class="text">
+      <p>
+        <strong>2015: MBBS Medicine</strong>, University of Nottingham
+      </p>
+      <p>
+        <strong>
+          2006: MSc Psychoacoustics and Music Information Technology (Merit)
+        </strong>
+        , City University London
+      </p>
+      <p>
+        <strong>2005: BSc(Hons) Neuroscience, 2:1</strong>, University College
+        London
+      </p>
+    </div>
+  </Section>
+  <Section title="personal-projects">
+    <div class="text">
+      <h3 id="coronavirus-3d-visualisation-www.covid19visualiser.com">
+        Coronavirus 3D visualisation:
+        <a href="https://covid19visualiser.com/">www.covid19visualiser.com</a>
+      </h3>
+      <ul>
+        <li>
+          A bespoke, interactive 3D visualisation of global COVID-19 cumulative
+          cases and reported deaths.
+        </li>
+        <li>Built in React, ThreeJS and GLSL.</li>
+        <li>
+          Uses a custom GLSL shader to dynamically move over 300,000 particles
+          to display cases/deaths over time using data from international
+          datasets.
+        </li>
+        <li>
+          Created a novel algorithm for transforming 32bit floating point data
+          to RGBA texture for use in the shader.
+        </li>
+        <li>
+          Developed a custom weighting algorithm to triangulate closest
+          geographical points based on Lat/Long data to each particle on the
+          sphere.
+        </li>
+      </ul>
+      <h3 id="personal-blog-www.patricknasralla.com">
+        Personal Blog:
+        <a href="https://www.patricknasralla.com">www.patricknasralla.com</a>
+      </h3>
+      <ul>
+        <li>Static site built in React using Gatsby and GraphQL.</li>
+        <li>Designed from scratch using custom css and typography.</li>
+      </ul>
+    </div>
+  </Section>
+  <Section title="">
+    <div class="text">
+      <p>References available on request.</p>
+    </div>
+  </Section>
+</BaseLayout>
+
+<style>
+  .title-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 8rem 0 4rem 0;
+    @media (min-width: 980px) {
+      padding: 10rem 0 5rem 0;
+    }
+  }
+
+  .logo-box {
+    width: 65px;
+    height: 65px;
+    fill: var(--highlight);
+    stroke: var(--highlight);
+    @media (min-width: 980px) {
+      width: 75px;
+      height: 75px;
+    }
+  }
+
+  .name {
+    font-weight: 300;
+    letter-spacing: -0.05rem;
+    text-transform: uppercase;
+    font-size: 2.2rem;
+    margin: 3rem 0 1.5rem 0;
+    text-align: center;
+    @media (min-width: 980px) {
+      font-size: 2.4rem;
+      margin: 4rem 0 2rem 0;
+    }
+  }
+
+  .statement-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 6rem 0;
+    @media (min-width: 980px) {
+      padding: 8rem 0;
+    }
+  }
+
+  .text {
+    width: 30rem;
+    font-family: var(--font-serif);
+    margin: 0;
+    @media (min-width: 375px) {
+      width: 35rem;
+    }
+    @media (min-width: 768px) {
+      width: 72rem;
+    }
+  }
+
+  .statement {
+    hyphens: none;
+    letter-spacing: -0.01rem;
+    font-weight: 400;
+    font-size: 1.7rem;
+    text-align: center;
+    line-height: 2.4rem;
+    color: var(--highlight);
+    margin: 0;
+    padding: 0;
+    @media (min-width: 768px) {
+      font-size: 1.8rem;
+      line-height: 2.5rem;
+    }
+    @media (min-width: 980px) {
+      font-size: 1.9rem;
+      line-height: 2.6rem;
+    }
+  }
+
+  .circle-large {
+    height: 8rem;
+    border-left: var(--highlight) solid 1px;
+    margin: 0 2rem 0 0;
+    @media (min-width: 768px) {
+      width: 6rem;
+      height: 6rem;
+      border: var(--highlight) solid 1px;
+      border-radius: 4rem;
+      margin: 0 2rem;
+    }
+  }
+
+  .circle-small {
+    display: none;
+    margin: 0 auto;
+    @media (min-width: 768px) {
+      display: block;
+      border: var(--highlight) solid 1px;
+      width: 1rem;
+      height: 1rem;
+      border-radius: 2rem;
+    }
+  }
+
+  .entry-line {
+    display: none;
+    @media (min-width: 768px) {
+      display: block;
+      width: 0;
+      height: 8rem;
+      margin: 0 auto;
+      border-left: var(--highlight) solid 1px;
+    }
+  }
+
+  .work-entry {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 2rem;
+    @media (max-width: 767px) {
+      margin-top: 3rem;
+    }
+  }
+
+  .work-title {
+    margin: 0;
+    padding: 0;
+    width: 17rem;
+    @media (min-width: 768px) {
+      text-align: right;
+      width: 30rem;
+    }
+  }
+
+  .work-date {
+    width: 8rem;
+    @media (min-width: 768px) {
+      text-align: left;
+      width: 30rem;
+    }
+  }
+
+  .work-description {
+    color: var(--highlight);
+  }
+</style>

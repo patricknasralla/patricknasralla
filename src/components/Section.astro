@@ -1,0 +1,63 @@
+---
+interface Props {
+  title: string;
+  highlight?: boolean;
+}
+const { title, highlight = false } = Astro.props;
+---
+
+<section class:list={['section', { highlight }]}>
+  <div class="section-title">
+    <h1>{title}</h1>
+  </div>
+  <slot />
+</section>
+
+<style>
+  .section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 6rem 0;
+    @media (min-width: 980px) {
+      padding: 8rem 0;
+    }
+  }
+
+  .highlight {
+    background-color: var(--background-highlight);
+  }
+
+  .section-title {
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+    margin: 0 auto 3rem auto;
+    text-align: center;
+    width: 30rem;
+    h1 {
+      font-weight: 300;
+      font-size: 2.2rem;
+      letter-spacing: -0.05rem;
+      margin: 0;
+    }
+    @media (min-width: 768px) {
+      width: 72rem;
+      padding-bottom: 1.4rem;
+      margin: 0 0 3.5rem 0;
+      border-bottom: 1px solid var(--highlight);
+      h1 {
+        font-size: 2.3rem;
+      }
+    }
+    @media (min-width: 980px) {
+      width: 96rem;
+      padding-bottom: 1.6rem;
+      margin: 0 0 4rem 0;
+      h1 {
+        font-size: 2.4rem;
+      }
+    }
+  }
+</style>
