@@ -1,6 +1,6 @@
 # patricknasralla.com
 
-Personal website, built with [Astro](https://astro.build/). Deployed to Netlify on merge to `master`.
+Personal website, built with [Astro](https://astro.build/). Deployed to Netlify on merge to `main`.
 
 ## Setup
 
