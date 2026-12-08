@@ -7,11 +7,10 @@ export const site = {
     email: 'patricknasralla@tr33llion.com',
   },
   social: {
-    twitter: 'https://twitter.com/GomiNoSensei',
     twitterHandle: '@GomiNoSensei',
+    bluesky: 'https://bsky.app/profile/patricknasralla.com',
     linkedin: 'https://www.linkedin.com/in/patricknasralla/',
     github: 'https://github.com/patricknasralla',
-    facebook: 'https://www.facebook.com/patrick.nasralla',
   },
 };
 
